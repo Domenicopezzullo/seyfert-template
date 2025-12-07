@@ -5,6 +5,7 @@ export default config.bot({
   locations: {
     base: "src",
     commands: "commands",
+    events: "events",
   },
   intents: ["Guilds"],
   // This configuration is optional, in case you want to receive interactions via HTTP
